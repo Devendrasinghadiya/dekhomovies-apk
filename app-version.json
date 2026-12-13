@@ -1,12 +1,12 @@
 {
-  "versionCode": 50,
-  "versionName": "8.6.0",
-  "minVersionCode": 50,
-  "title": "DekhoMovies v8.6.0 — S1 Screenscape VIP (Default) + Real &TV HD Live TV Fix",
+  "versionCode": 51,
+  "versionName": "8.6.1",
+  "minVersionCode": 51,
+  "title": "DekhoMovies v8.6.1 — Clean Ad-Free Experience (Monetag Completely Removed)",
   "changelog": [
-    "Player S1 & S2 Wapas Switch: Server 1 (Screenscape VIP) ab default stream hai, aur fail hone par 14s baad Server 2 (NXSHA VIP) par auto-switch hota hai.",
-    "Live TV &TV HD Fixed: &TV HD (#101 / ID 472) par ab Anand TV ki jagah real &TV HD stream + live ClearKeys chalte hain.",
-    "In-App Update Notification + All 1,241 Live TV Fixed: Airtel/Jio sabhi networks par instant update alert aur repaired Live TV channels."
+    "Monetag Completely Removed: Sabhi Monetag popup/redirect/push scripts app aur websites se permanently hata diye gaye hain.",
+    "Player S1 & S2: Server 1 (Screenscape VIP) default aur fail hone par 14s baad Server 2 (NXSHA VIP) par auto-switch.",
+    "Live TV Fixed: Sabhi 1,241+ Live TV channels (&TV HD 472 real JioTV stream samet) chal rahe hain."
   ],
   "apkUrl": "https://github.com/Devendrasinghadiya/dekhomovies-apk/raw/main/dekhomovies.apk",
   "forceUpdate": true,
