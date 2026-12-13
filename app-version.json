@@ -1,12 +1,12 @@
 {
-  "versionCode": 49,
-  "versionName": "8.5.9",
-  "minVersionCode": 49,
-  "title": "DekhoMovies v8.5.9 — Live TV Fix + Airtel Update Notification & 0% Vercel",
+  "versionCode": 50,
+  "versionName": "8.6.0",
+  "minVersionCode": 50,
+  "title": "DekhoMovies v8.6.0 — S1 Screenscape VIP (Default) + Real &TV HD Live TV Fix",
   "changelog": [
-    "In-App Update Notification Fix: Ab Airtel / Jio / Wi-Fi sabhi networks par naya update notification aur modal turant aata hai (custom domain + GitHub mirror racing).",
-    "Live TV Full Fix: Sabhi 1,241+ Live TV channels ClearKey DRM & local phone proxy ke saath chalaye gaye!",
-    "Player S1 & S2 Swap: Server 1 (NXSHA VIP) default hai aur fail hone par 14s baad Server 2 (Screenscape VIP) auto-switch hota hai."
+    "Player S1 & S2 Wapas Switch: Server 1 (Screenscape VIP) ab default stream hai, aur fail hone par 14s baad Server 2 (NXSHA VIP) par auto-switch hota hai.",
+    "Live TV &TV HD Fixed: &TV HD (#101 / ID 472) par ab Anand TV ki jagah real &TV HD stream + live ClearKeys chalte hain.",
+    "In-App Update Notification + All 1,241 Live TV Fixed: Airtel/Jio sabhi networks par instant update alert aur repaired Live TV channels."
   ],
   "apkUrl": "https://github.com/Devendrasinghadiya/dekhomovies-apk/raw/main/dekhomovies.apk",
   "forceUpdate": true,
