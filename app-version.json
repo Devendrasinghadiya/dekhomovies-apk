@@ -1,12 +1,12 @@
 {
-  "versionCode": 52,
-  "versionName": "8.6.2",
-  "minVersionCode": 52,
-  "title": "DekhoMovies v8.6.2 — All Live TV Channels (&TV, Star Sports, Sony, Zee) Fixed",
+  "versionCode": 53,
+  "versionName": "8.6.3",
+  "minVersionCode": 53,
+  "title": "DekhoMovies v8.6.3 — &pictures, Zee Cinema, Star Gold Select + Multi-Source Server 2",
   "changelog": [
-    "&TV HD [472] & Star Sports Channels Fixed: &TV HD real AndTVHD_MOB stream aur Wurl backup ke saath live hai, saath hi Star Sports 1/2/Hindi/Select 1/2 aur Cricket Live Match Alternates add kar diye gaye hain.",
-    "50+ ClearKey & 47 Jio _MOB Channels Recovered: Sony SAB HD, SET HD, Zee TV HD, Zee Cinema HD, Sony Ten 1/2 HD, Discovery, Republic TV/Bharat aur 1,100+ Live Channels verify ho chuke hain.",
-    "Smart Player Auto-Failover & Token Refresh: Black-screen hang watchdog ab real video frame check karta hai aur dead/403 servers se turant backup server par shift hota hai."
+    "&pictures, Zee Cinema & Star Gold Select Fixed: &pictures (&Pictures/HD direct HLS), Zee Cinema (SD/HD direct HLS + Server 1 HD) aur Star Gold Select (JioTV ClearKey + HD) ab seedhe chal rahe hain.",
+    "Multi-Source Server 2 Engine (YuppTV, SonyLIV, CloudFront, Amagi, BDXI, mjunoon): Purane sabhi working Server 2 sources safe rakhte hue 917 channels par Server 2 aur 557 channels par multi-mirror Server 2 failover (S2.1, S2.2...) joda gaya hai.",
+    "198 Server 1 JioTV ClearKeys + SonyLIV Live Sports Events: Sony Ten 1/2/3/5, SET HD, SAB HD, Sony Max, Colors, Discovery, Pogo, Nick aur Live Cricket/Football SonyLIV events add kiye gaye hain."
   ],
   "apkUrl": "https://github.com/Devendrasinghadiya/dekhomovies-apk/raw/main/dekhomovies.apk",
   "forceUpdate": true,
