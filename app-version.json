@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
-  "versionName": "8.6.3",
-  "minVersionCode": 53,
-  "title": "DekhoMovies v8.6.3 — &pictures, Zee Cinema, Star Gold Select + Multi-Source Server 2",
+  "versionCode": 54,
+  "versionName": "8.6.4",
+  "minVersionCode": 54,
+  "title": "DekhoMovies v8.6.4 — Star Sports, Sony Sports, Zee Cinema, &pictures & Star Gold Select Auto-Failover Fix",
   "changelog": [
     "&pictures, Zee Cinema & Star Gold Select Fixed: &pictures (&Pictures/HD direct HLS), Zee Cinema (SD/HD direct HLS + Server 1 HD) aur Star Gold Select (JioTV ClearKey + HD) ab seedhe chal rahe hain.",
     "Multi-Source Server 2 Engine (YuppTV, SonyLIV, CloudFront, Amagi, BDXI, mjunoon): Purane sabhi working Server 2 sources safe rakhte hue 917 channels par Server 2 aur 557 channels par multi-mirror Server 2 failover (S2.1, S2.2...) joda gaya hai.",
