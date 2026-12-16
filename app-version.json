@@ -1,14 +1,14 @@
 {
-  "versionCode": 51,
-  "versionName": "8.6.1",
-  "minVersionCode": 51,
-  "title": "DekhoMovies v8.6.1 — Clean Ad-Free Experience (Monetag Completely Removed)",
+  "versionCode": 52,
+  "versionName": "8.6.2",
+  "minVersionCode": 52,
+  "title": "DekhoMovies v8.6.2 — All Live TV Channels (&TV, Star Sports, Sony, Zee) Fixed",
   "changelog": [
-    "Monetag Completely Removed: Sabhi Monetag popup/redirect/push scripts app aur websites se permanently hata diye gaye hain.",
-    "Player S1 & S2: Server 1 (Screenscape VIP) default aur fail hone par 14s baad Server 2 (NXSHA VIP) par auto-switch.",
-    "Live TV Fixed: Sabhi 1,241+ Live TV channels (&TV HD 472 real JioTV stream samet) chal rahe hain."
+    "&TV HD [472] & Star Sports Channels Fixed: &TV HD real AndTVHD_MOB stream aur Wurl backup ke saath live hai, saath hi Star Sports 1/2/Hindi/Select 1/2 aur Cricket Live Match Alternates add kar diye gaye hain.",
+    "50+ ClearKey & 47 Jio _MOB Channels Recovered: Sony SAB HD, SET HD, Zee TV HD, Zee Cinema HD, Sony Ten 1/2 HD, Discovery, Republic TV/Bharat aur 1,100+ Live Channels verify ho chuke hain.",
+    "Smart Player Auto-Failover & Token Refresh: Black-screen hang watchdog ab real video frame check karta hai aur dead/403 servers se turant backup server par shift hota hai."
   ],
   "apkUrl": "https://github.com/Devendrasinghadiya/dekhomovies-apk/raw/main/dekhomovies.apk",
   "forceUpdate": true,
-  "releaseDate": "2026-12-13"
+  "releaseDate": "2026-12-16"
 }
