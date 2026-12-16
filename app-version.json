@@ -1,14 +1,14 @@
 {
-  "versionCode": 54,
-  "versionName": "8.6.4",
-  "minVersionCode": 54,
-  "title": "DekhoMovies v8.6.4 — Star Sports, Sony Sports, Zee Cinema, &pictures & Star Gold Select Auto-Failover Fix",
+  "versionCode": 55,
+  "versionName": "8.6.5",
+  "minVersionCode": 55,
+  "title": "DekhoMovies v8.6.5 — JioTV-Only Server 1, YuppTV Multi-Source Server 2 & Channel Icons Overhaul",
   "changelog": [
-    "&pictures, Zee Cinema & Star Gold Select Fixed: &pictures (&Pictures/HD direct HLS), Zee Cinema (SD/HD direct HLS + Server 1 HD) aur Star Gold Select (JioTV ClearKey + HD) ab seedhe chal rahe hain.",
-    "Multi-Source Server 2 Engine (YuppTV, SonyLIV, CloudFront, Amagi, BDXI, mjunoon): Purane sabhi working Server 2 sources safe rakhte hue 917 channels par Server 2 aur 557 channels par multi-mirror Server 2 failover (S2.1, S2.2...) joda gaya hai.",
-    "198 Server 1 JioTV ClearKeys + SonyLIV Live Sports Events: Sony Ten 1/2/3/5, SET HD, SAB HD, Sony Max, Colors, Discovery, Pogo, Nick aur Live Cricket/Football SonyLIV events add kiye gaye hain."
+    "Server 1 = Exclusive JioTV Feed (708 Channels): Sirf JioTV channels aur live JioTV/Sportlink APIs par shift kiya gaya, SD/HD mismatch fix kiye gaye (normal channels mein ab HD nahi aayega).",
+    "Server 2 = Verified YuppTV + Multi-Source Backup (1,012+ Channels): YuppTV (adaptive-streams/CloudFront SMIL/vgcdn), SXCCE, Amazon/WBD Sports, SUNNXT, keys.json aur iptv-org streams ko deep-verify karke Server 2 mein joda gaya.",
+    "Wrong Channel Icons Fixed: Star Sports 1 HD, Star Sports Select, Hero Banner, EPG aur 1,193+ channel logos ko 100% HTTP 200 verified icons se replace kiya gaya."
   ],
   "apkUrl": "https://github.com/Devendrasinghadiya/dekhomovies-apk/raw/main/dekhomovies.apk",
   "forceUpdate": true,
-  "releaseDate": "2026-12-16"
+  "releaseDate": "2026-12-17"
 }
