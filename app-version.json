@@ -1,12 +1,12 @@
 {
-  "versionCode": 55,
-  "versionName": "8.6.5",
-  "minVersionCode": 55,
-  "title": "DekhoMovies v8.6.5 — JioTV-Only Server 1, YuppTV Multi-Source Server 2 & Channel Icons Overhaul",
+  "versionCode": 56,
+  "versionName": "8.6.6",
+  "minVersionCode": 56,
+  "title": "DekhoMovies v8.6.6 — Goldmines All-5 Fix, Live Zee5 + Tata Play Server 2 & JioTV ClearKeys",
   "changelog": [
-    "Server 1 = Exclusive JioTV Feed (708 Channels): Sirf JioTV channels aur live JioTV/Sportlink APIs par shift kiya gaya, SD/HD mismatch fix kiye gaye (normal channels mein ab HD nahi aayega).",
-    "Server 2 = Verified YuppTV + Multi-Source Backup (1,012+ Channels): YuppTV (adaptive-streams/CloudFront SMIL/vgcdn), SXCCE, Amazon/WBD Sports, SUNNXT, keys.json aur iptv-org streams ko deep-verify karke Server 2 mein joda gaya.",
-    "Wrong Channel Icons Fixed: Star Sports 1 HD, Star Sports Select, Hero Banner, EPG aur 1,193+ channel logos ko 100% HTTP 200 verified icons se replace kiya gaya."
+    "Goldmines All 5 Channels Fixed: Goldmines, Goldmines 2, Goldmines Action, Goldmines Bollywood & Goldmines Movies ab instant 720p HD play karte hain (lazy Channel Guide + Video remount reset fix).",
+    "Zee5 & Tata Play Live in Server 2 (1,057 Channels): Direct Zee5 live resolver (75+ linked + 30 naye channels) aur unencrypted Tata Play + YuppTV/SXCCE/TangoTV sources 2.1–2.6 exact labels ke saath jode gaye.",
+    "JioTV Server 1 Boost + Honest Routing: 40 extra ClearKey channels + 31 fast Sportlink live feeds; jahan Jio `_MOB` key public API par na ho wahan bina rukawat auto Server 2 failover."
   ],
   "apkUrl": "https://github.com/Devendrasinghadiya/dekhomovies-apk/raw/main/dekhomovies.apk",
   "forceUpdate": true,
