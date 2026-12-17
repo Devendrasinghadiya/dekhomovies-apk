@@ -1,12 +1,12 @@
 {
-  "versionCode": 57,
-  "versionName": "8.6.7",
-  "minVersionCode": 57,
-  "title": "DekhoMovies v8.6.7 — Fast Channel Guide, Zee5 + Tata Play Server 2 & Goldmines HD Fix",
+  "versionCode": 58,
+  "versionName": "8.6.8",
+  "minVersionCode": 58,
+  "title": "DekhoMovies v8.6.8 — JioTV Star Gold/Sony/Zee Fix & SonyLIV Live Server 2",
   "changelog": [
-    "Goldmines All 5 Channels Fixed: Goldmines, Goldmines 2, Goldmines Action, Goldmines Bollywood & Goldmines Movies ab instant 720p HD play karte hain (windowed Channel Guide + Video remount reset).",
-    "Zee5 & Tata Play Live in Server 2 (1,057 Channels): Direct Zee5 live resolver (75+ linked + 30 naye channels), HEVC fast-failover & Tata Play/YuppTV/SXCCE/TangoTV 2.1–2.6 exact source labels.",
-    "Fast JioTV Failover + ClearKeys: HTTP 451 instant Server 2 shift (no 12s hang), 40 extra ClearKey channels aur 31 fast Sportlink live feeds."
+    "JioTV Server 1 Broadpeak Upgrade: Star Gold, Star Gold HD, Star Gold 2 HD, Sony Max HD, Sony PIX HD, Sony SAB HD, Sony PAL, Sony Wah, Zee Cinema HD & &Pictures HD ab direct ClearKey + Broadpeak Server 1 pr chalte hain.",
+    "SonyLIV Live 24x7 Server 2 (23 Channels): Sony TV/SET HD, Sony SAB HD, Sony MAX/HD/2, Sony PIX HD, Sony PAL, Sony Wah, Sony BBC Earth HD, Sony YAY, Sony Marathi, Sony Aath aur Sony Sports Ten 1-5 ab Server 2 me live hain.",
+    "Smart SD/HD Parity & APK Proxy Headers: ClearKey merge fix, Zee5/SXCCE HD/SD mixup cleanup, aur native APK SonyLIV referrer headers."
   ],
   "apkUrl": "https://github.com/Devendrasinghadiya/dekhomovies-apk/raw/main/dekhomovies.apk",
   "forceUpdate": true,
