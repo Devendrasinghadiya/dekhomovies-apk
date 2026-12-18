@@ -1,12 +1,12 @@
 {
-  "versionCode": 59,
-  "versionName": "8.6.9",
-  "minVersionCode": 59,
-  "title": "DekhoMovies v8.6.9 — JioTV Token/ClearKey Fix, Tata Play S2 & Avengers Doomsday S2",
+  "versionCode": 60,
+  "versionName": "8.7.0",
+  "minVersionCode": 60,
+  "title": "DekhoMovies v8.7.0 — Jio/ISP Auto-Cloudflare Fix & YouTube-Style Corner Mini-Player (PiP)",
   "changelog": [
-    "Avengers: Doomsday Default Server 2: Nayi trending movie Avengers: Doomsday open karte hi ab sidha working Server 2 (NXSHA VIP) par start hogi.",
-    "JioTV Token & ClearKey Upgrade: Fresh jai.ent wildcard token priority aur 138+ channels par updated ClearKeys merge kiye gaye hain (Sony Max, Sony SAB, SET HD, Sony Ten 1-5, Star Gold & Star Gold Select).",
-    "Tata Play FTA & Clean Server 2: Verified Tata Play FTA/ClearKey channels + 439+ working sxcce/jtv backup feeds add kiye gaye aur dead sxcce/live links remove kiye gaye."
+    "Jio & Blocked ISP TMDB Fix: APK me Jio / blocked networks par ab Home, Details, Cast & Posters automatically Cloudflare Worker se fast load honge — aur Airtel / Wi-Fi jahan TMDB direct chalta hai wahan ZERO Cloudflare quota use hoga.",
+    "YouTube Premium Style Mini-Player (PiP): APK minimize (Home button) karne ya player me 'Mini' tap karne par ab movie aur Live TV screen ke corner me chote floating window me chalti rahegi.",
+    "Settings Option Added: Header Settings me naya 'Background Mini-Player (PiP)' ON/OFF toggle add kiya gaya hai."
   ],
   "apkUrl": "https://github.com/Devendrasinghadiya/dekhomovies-apk/raw/main/dekhomovies.apk",
   "forceUpdate": true,
