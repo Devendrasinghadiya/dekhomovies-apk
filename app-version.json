@@ -1,14 +1,14 @@
 {
-  "versionCode": 58,
-  "versionName": "8.6.8",
-  "minVersionCode": 58,
-  "title": "DekhoMovies v8.6.8 — JioTV Star Gold/Sony/Zee Fix & SonyLIV Live Server 2",
+  "versionCode": 59,
+  "versionName": "8.6.9",
+  "minVersionCode": 59,
+  "title": "DekhoMovies v8.6.9 — JioTV Token/ClearKey Fix, Tata Play S2 & Avengers Doomsday S2",
   "changelog": [
-    "JioTV Server 1 Broadpeak Upgrade: Star Gold, Star Gold HD, Star Gold 2 HD, Sony Max HD, Sony PIX HD, Sony SAB HD, Sony PAL, Sony Wah, Zee Cinema HD & &Pictures HD ab direct ClearKey + Broadpeak Server 1 pr chalte hain.",
-    "SonyLIV Live 24x7 Server 2 (23 Channels): Sony TV/SET HD, Sony SAB HD, Sony MAX/HD/2, Sony PIX HD, Sony PAL, Sony Wah, Sony BBC Earth HD, Sony YAY, Sony Marathi, Sony Aath aur Sony Sports Ten 1-5 ab Server 2 me live hain.",
-    "Smart SD/HD Parity & APK Proxy Headers: ClearKey merge fix, Zee5/SXCCE HD/SD mixup cleanup, aur native APK SonyLIV referrer headers."
+    "Avengers: Doomsday Default Server 2: Nayi trending movie Avengers: Doomsday open karte hi ab sidha working Server 2 (NXSHA VIP) par start hogi.",
+    "JioTV Token & ClearKey Upgrade: Fresh jai.ent wildcard token priority aur 138+ channels par updated ClearKeys merge kiye gaye hain (Sony Max, Sony SAB, SET HD, Sony Ten 1-5, Star Gold & Star Gold Select).",
+    "Tata Play FTA & Clean Server 2: Verified Tata Play FTA/ClearKey channels + 439+ working sxcce/jtv backup feeds add kiye gaye aur dead sxcce/live links remove kiye gaye."
   ],
   "apkUrl": "https://github.com/Devendrasinghadiya/dekhomovies-apk/raw/main/dekhomovies.apk",
   "forceUpdate": true,
-  "releaseDate": "2026-12-17"
+  "releaseDate": "2026-12-18"
 }
