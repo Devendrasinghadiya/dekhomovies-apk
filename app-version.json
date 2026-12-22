@@ -1,14 +1,14 @@
 {
-  "versionCode": 60,
-  "versionName": "8.7.0",
-  "minVersionCode": 60,
-  "title": "DekhoMovies v8.7.0 — Jio/ISP Auto-Cloudflare Fix & YouTube-Style Corner Mini-Player (PiP)",
+  "versionCode": 61,
+  "versionName": "8.7.1",
+  "minVersionCode": 61,
+  "title": "DekhoMovies v8.7.1 — Login-Only Live TV Access & Mobile Account Support",
   "changelog": [
-    "Jio & Blocked ISP TMDB Fix: APK me Jio / blocked networks par ab Home, Details, Cast & Posters automatically Cloudflare Worker se fast load honge — aur Airtel / Wi-Fi jahan TMDB direct chalta hai wahan ZERO Cloudflare quota use hoga.",
-    "YouTube Premium Style Mini-Player (PiP): APK minimize (Home button) karne ya player me 'Mini' tap karne par ab movie aur Live TV screen ke corner me chote floating window me chalti rahegi.",
-    "Settings Option Added: Header Settings me naya 'Background Mini-Player (PiP)' ON/OFF toggle add kiya gaya hai."
+    "Live TV Members-Only Access: Live TV dekhne ke liye ab Website aur Android APK dono par Login zaroori hai.",
+    "APK & Mobile Login Support: Header me Login / Account profile button add kiya gaya hai aur Android WebView me Clerk auth flow upgrade kiya gaya hai.",
+    "Previous v8.7.0 Fixes Included: Jio Auto-Cloudflare TMDB routing aur YouTube-style Corner Mini-Player (PiP)."
   ],
   "apkUrl": "https://github.com/Devendrasinghadiya/dekhomovies-apk/raw/main/dekhomovies.apk",
   "forceUpdate": true,
-  "releaseDate": "2026-12-18"
+  "releaseDate": "2026-12-22"
 }
